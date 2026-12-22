@@ -4,22 +4,33 @@ printf "" >> "${test_tmp_dir}/failed"
 printf "" >> "${test_tmp_dir}/passed"
 
 expect() {
+  sleep 5
+
   local method=$1
   local endpoint=$2
-  local password=$3
-  local content=$4
-  local expected=$5
+  local expected=$3
+  local content=""
+  local extra_headers=""
+
+  if [[ ! -z "$4" ]]; then
+    content="$4"
+  fi
+
+  if [[ ! -z "$5" ]]; then
+    extra_headers="$5"
+  fi
 
   local response=$(curl -s "${URL}${endpoint}" \
     -X "${method}" \
-    -H "Authorization: ${password}" \
     -d "${content}" \
-    -w "\n%{http_code}\n%{time_total}"
+    -H "${extra_headers}" \
+    -w "\n---%{http_code}--%{time_total}"
   )
 
-  local result=$(echo "${response}" | tail -r | tail -n +3 | tail -r)
-  local status=$(echo "${response}" | tail -n 2 | head -n 1)
-  local latency=$(echo "${response}" | tail -n 1)
+  local result="${response%---*}"
+  local stats="${response##*---}"
+  local status="${stats%--*}"
+  local latency="${stats#*--}"
 
   if grep -qzE "${expected}" <<< "${result}"; then
     printf "passed ${status} ${latency}\n" >> "${test_tmp_dir}/passed"
@@ -63,8 +74,22 @@ prepare() {
   trap cleanup EXIT
 
   URL="http://localhost:$PORT"
+  local healthy=""
 
-  sleep 2
+  for i in $(seq 1 10); do
+    healthy=$(curl -s "${URL}/health")
+
+    if [[ $healthy == "healthy" ]]; then
+      break
+    fi
+
+    sleep 1
+  done
+
+  if [[ $healthy != "healthy" ]]; then
+    printf "Server failed to start\n"
+    exit 1
+  fi
 }
 
 export -f expect
