@@ -47,8 +47,10 @@ mv dirs.txt meta/dirs.txt
 BIRCH_URL="https://bashbrunch.attaditya.space/birch/install"
 curl -fssL $BIRCH_URL | bash -s -- --continue
 
-source $HOME/.bashrc
-(cd web && birch)
+export BIRCH_ROOT=$HOME/.birch
+cd web
+bash $BIRCH_ROOT/birch.sh
+cd ..
 
 mv web/build/* ./
 rm -rf web
