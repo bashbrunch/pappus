@@ -1,0 +1,72 @@
+head
+  title
+    #Pappus by BashBrunch
+
+  meta
+    @charset=UTF-8
+
+  meta
+    @name=viewport
+    @content=width=device-width, initial-scale=1.0
+
+  meta
+    @name=description
+    @content=Pappus is a lightweight Bash framework for creating HTTP servers. It is designed to be simple, fast, and easy to use.
+
+  meta
+    @property=og:url
+    @content=https://bashbrunch.attaditya.space/pappus/
+
+  meta
+    @property=og:type
+    @content=website
+
+  meta
+    @property=og:title
+    @content=Pappus by BashBrunch
+
+  meta
+    @property=og:description
+    @content=Pappus is a lightweight Bash framework for creating HTTP servers. It is designed to be simple, fast, and easy to use.
+
+  meta
+    @property=og:image
+    @content=https://bashbrunch.attaditya.space/pappus/preview.png
+
+  meta
+    @name=twitter:card
+    @content=summary_large_image
+
+  meta
+    @property=twitter:domain
+    @content=https://bashbrunch.attaditya.space/pappus/
+
+  meta
+    @property=twitter:url
+    @content=https://bashbrunch.attaditya.space/pappus/
+
+  meta
+    @name=twitter:title
+    @content=Pappus by BashBrunch
+
+  meta
+    @name=twitter:description
+    @content=Pappus is a lightweight Bash framework for creating HTTP servers. It is designed to be simple, fast, and easy to use.
+
+  meta
+    @name=twitter:image
+    @content=https://bashbrunch.attaditya.space/pappus/preview.png
+
+  link
+    @rel=shortcut icon
+    @href=favicon.ico
+    @type=image/png
+
+  link
+    @rel=stylesheet
+    @href=styles/base.css
+
+  link
+    @rel=stylesheet
+    @href=https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css
+

@@ -1,0 +1,36 @@
+.input {
+  --depth: 0.125rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-shade);
+  background: var(--color-white);
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: calc(4 * var(--depth));
+  cursor: text important;
+  outline: none;
+  line-height: 0.9;
+  font-size: 0.75rem;
+
+  box-shadow: var(--depth) var(--depth) 0 var(--color-focus),
+    inset 0.0625rem 0.0625rem 0.125rem hsl(
+      from var(--color-black) h s l / 0.1
+    );
+
+  transition:
+    transform 0.2s ease-out,
+    box-shadow 0.2s ease-out,
+    background-color 0.2s ease-in-out;
+}
+
+.input:not(:disabled):hover {
+  background-color: var(--color-prime);
+}
+
+.input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed important;
+}
+

@@ -1,0 +1,101 @@
+.cover {
+  position: relative;
+  width: 100%;
+  min-height: 8rem;
+  scale: 1.25;
+  flex: 1;
+  cursor: default important;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size:
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto,
+    random(1rem, 1.75rem) auto;
+
+  background-image:
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png"),
+    url("../../assets/logo.png");
+
+  background-position:
+    8% 76%, 21% 28%, 37% 82%, 52% 17%, 69% 71%, 87% 32%,
+    15% 51%, 32% 9%, 47% 57%, 76% 12%, 94% 83%, 4% 15%,
+    25% 88%, 59% 39%, 81% 61%, 42% 28%, 12% 9%, 64% 87%,
+    91% 12%, 35% 52%, 72% 26%, 18% 81%, 54% 71%, 97% 48%,
+    45% 90%, 6% 43%, 83% 88%, 29% 37%, 61% 6%, 96% 9%;
+}
+

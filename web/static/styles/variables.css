@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=DynaPuff:wght@400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Parkinsans:wght@300..800&family=Pixelify+Sans:wght@400..700&display=swap');
+
+:root {
+  --color-focus: #3B78B5;
+  --color-prime: #CBE4FA;
+  --color-hyped: #DCEEFF;
+  --color-shade: #2C4A6B;
+  --color-shine: #a9d7eb;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-failure: #e72424;
+  --color-success: #89c159;
+  --color-warning: #f4ec9a;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Parkinsans", sans-serif;
+  --font-hand: "Annie Use Your Telescope", cursive;
+}
+

@@ -1,0 +1,18 @@
+div
+  h2
+    #Why Pappus?
+
+  div
+    h3
+      #Designed for Anywhere
+
+    p
+      #Made with pure Bash, Pappus can run almost on any Unix-like system. It just requires presence of Bash 3.2+ and netcat (nc) to run.
+
+  div
+    h3
+      #Low Overhead
+
+    p
+      #Pappus, is just trying to be a simple framework to create HTTP servers.
+

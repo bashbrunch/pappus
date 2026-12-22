@@ -1,0 +1,9 @@
+div
+  @id=install
+  h2
+    #Get Pappus
+
+  pre
+    code
+      #curl -fsSL https://bashbrunch.attaditya.space/pappus/install | bash
+

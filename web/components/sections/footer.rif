@@ -1,0 +1,67 @@
+footer
+  div
+    @style=display: flex; flex-direction: column; gap: 2rem;
+    div
+      @class=center
+      img
+        @src=https://bashbrunch.attaditya.space/pappus/logo.png
+        @alt=Logo
+        @width=200
+        @height=200
+        @style=filter: drop-shadow(0 0 0.75rem hsl(from var(--color-shade) h s l / 0.25));
+
+      h1
+        #Pappus
+
+    a
+      @href=https://bashbrunch.attaditya.space
+      @target=_blank
+      @rel=noreferrer
+      @style=text-decoration: none;
+      div
+        @class=bashbrunch-branding
+        @style=--bashbrunch-branding-size: 2rem;
+        span
+          #Product by
+
+        div
+          @class=logo
+          img
+            @src=https://bashbrunch.attaditya.space/logo.png
+            @alt=BashBrunch Logo
+            @class=logo
+
+        div
+          @class=text
+          @style=font-family: var(--font-mono);
+          #Bash<br>Brunch
+
+    div
+      @style=display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;
+      a
+        @href=https://github.com/bashbrunch/pappus
+        @target=_blank
+        @rel=noreferrer
+        @style=text-decoration: none;
+        button
+          @class=button
+          #GitHub
+
+      a
+        @href=https://bashbrunch.attaditya.space
+        @target=_blank
+        @rel=noreferrer
+        @style=text-decoration: none;
+        button
+          @class=button
+          #BashBrunch
+
+      a
+        @href=https://attaditya.space/
+        @target=_blank
+        @rel=noreferrer
+        @style=text-decoration: none;
+        button
+          @class=button
+          #AttAditya
+

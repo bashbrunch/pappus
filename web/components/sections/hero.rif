@@ -1,0 +1,20 @@
+div
+  div
+    @class=center
+    img
+      @src=https://bashbrunch.attaditya.space/pappus/logo.png
+      @alt=Logo
+      @width=200
+      @height=200
+      @style=filter: drop-shadow(0 0 0.75rem hsl(from var(--color-shade) h s l / 0.25));
+
+    h1
+      #Pappus
+
+    p
+      em
+        #The Lightweight Bash HTTP Framework
+
+    p
+      #Pappus is a lightweight Bash framework for creating HTTP servers.
+

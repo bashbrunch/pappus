@@ -1,0 +1,25 @@
+body
+  main
+    section
+      div
+        @class=cover
+
+    section
+      .sections.hero
+
+    section
+      .sections.install
+
+    section
+      .sections.why
+
+    section
+      .sections.example
+
+    section
+      .sections.footer
+
+    section
+      div
+        @class=cover
+

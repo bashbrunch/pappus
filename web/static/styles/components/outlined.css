@@ -1,0 +1,5 @@
+.outlined {
+  filter:
+    drop-shadow(var(--outline-stroke) var(--outline-stroke) 0 var(--color-focus)) drop-shadow(calc(-1 * var(--outline-stroke)) var(--outline-stroke) 0 var(--color-focus)) drop-shadow(var(--outline-stroke) calc(-1 * var(--outline-stroke)) 0 var(--color-focus)) drop-shadow(calc(-1 * var(--outline-stroke)) calc(-1 * var(--outline-stroke)) 0 var(--color-focus)) drop-shadow(var(--outline-stroke) 0 0 var(--color-focus)) drop-shadow(calc(-1 * var(--outline-stroke)) 0 0 var(--color-focus)) drop-shadow(0 var(--outline-stroke) 0 var(--color-focus)) drop-shadow(0 calc(-1 * var(--outline-stroke)) 0 var(--color-focus));
+}
+

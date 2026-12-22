@@ -1,0 +1,45 @@
+section {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 60rem;
+}
+
+h1 {
+  font-family: var(--font-hand);
+  font-size: 6rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: var(--font-hand);
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-family: var(--font-hand);
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+blockquote {
+  background: var(--color-prime);
+  opacity: 0.75;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+li {
+  margin-left: 1.5rem;
+}
+

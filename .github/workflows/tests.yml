@@ -1,0 +1,27 @@
+name: Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - '*'
+
+permissions:
+  contents: write
+
+jobs:
+  tests:
+    if: github.event_name != 'workflow_dispatch' || github.repository_owner == github.actor
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run tests script
+        run: |
+          chmod +x tests/*.sh
+          chmod +x tests/core/*.sh
+          chmod +x tests/suites/*/*.sh
+          bash tests/main.sh
+

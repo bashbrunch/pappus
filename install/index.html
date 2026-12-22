@@ -1,0 +1,6 @@
+app_provider="https://bashbrunch.attaditya.space"
+app_name="pappus"
+
+installer_url="${app_provider}/${app_name}/install/src/main.sh"
+curl -fsSL $installer_url | bash -s -- $@
+
