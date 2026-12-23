@@ -1,0 +1,33 @@
+.bashbrunch-branding {
+  position: relative;
+  z-index: 10;
+  height: calc(var(--bashbrunch-branding-size) * 0.75);
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-shade);
+  gap: 0.5rem;
+  box-sizing: content-box;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  border-bottom: none;
+  font-size: calc(0.5 * var(--bashbrunch-branding-size));
+}
+
+.bashbrunch-branding .text {
+  font-size: calc(0.24 * var(--bashbrunch-branding-size));
+  font-weight: 900;
+  text-align: left;
+  line-height: 0.9;
+  align-self: flex-end;
+  padding: calc(0.08 * var(--bashbrunch-branding-size)) 0;
+  margin-left: calc(-0.3 * var(--bashbrunch-branding-size));
+  color: var(--color-focus);
+}
+
+.bashbrunch-branding .logo {
+  height: 100%;
+}
+

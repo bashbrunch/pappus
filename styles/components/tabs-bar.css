@@ -1,0 +1,23 @@
+.tabs-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 0.5rem;
+}
+
+.tabs {
+  flex: 1;
+  display: inline-block;
+  text-decoration: none;
+  color: var(--color-shade);
+  background: var(--color-white);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: 0.125rem solid var(--color-focus);
+  box-shadow: 0.125rem 0.125rem 0 var(--color-focus);
+}
+
