@@ -4,7 +4,7 @@ printf "" >> "${test_tmp_dir}/failed"
 printf "" >> "${test_tmp_dir}/passed"
 
 expect() {
-  sleep 10
+  sleep 3
 
   local method=$1
   local endpoint=$2
@@ -24,7 +24,7 @@ expect() {
     -X "${method}" \
     -d "${content}" \
     -H "${extra_headers}" \
-    -w "\n---%{http_code}--%{time_total}"
+    -w "---%{http_code}--%{time_total}"
   )
 
   local result="${response%---*}"
