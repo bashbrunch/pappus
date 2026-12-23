@@ -4,7 +4,7 @@ printf "" >> "${test_tmp_dir}/failed"
 printf "" >> "${test_tmp_dir}/passed"
 
 expect() {
-  sleep 5
+  sleep 10
 
   local method=$1
   local endpoint=$2
@@ -32,7 +32,7 @@ expect() {
   local status="${stats%--*}"
   local latency="${stats#*--}"
 
-  if grep -qzE "${expected}" <<< "${result}"; then
+  if [[ "${result}" =~ $expected ]]; then
     printf "passed ${status} ${latency}\n" >> "${test_tmp_dir}/passed"
     return 0
   fi
